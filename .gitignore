@@ -1,0 +1,6 @@
+production_emotion_model/
+rag_db/
+node_modules/
+.next/
+__pycache__/
+.env

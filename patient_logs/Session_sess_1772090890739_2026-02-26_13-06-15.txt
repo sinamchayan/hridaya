@@ -1,0 +1,54 @@
+USER DAILY SCHEDULE:
+hj
+
+TRANSCRIPT:
+[NEUTRAL] User: hj
+Jarvis: Got it, thanks for sharing your schedule, hj. 😊 Before we dive in, was there anything—even a small moment—that made you happy today? Or perhaps a highlight, even if the day felt tough?
+
+[NEUTRAL] User: fhjfghjfh hj fh
+Jarvis: It sounds like things might be feeling a bit jumbled right now, and even a little frustrating, perhaps masked by the seemingly random words. It takes courage to share anything at all, and I appreciate you doing so. 
+
+What, if anything, brought a small moment of peace or satisfaction to your day so far?
+
+[NEUTRAL] User: nothing
+Jarvis: It sounds like things feel…empty right now. Sometimes “nothing” carries a weight that’s hard to put into words, and it’s okay to acknowledge that. 
+
+What, if anything, offered a small moment of peace or quiet today?
+
+[DISGUST] User: i am frustrated by testing you
+Jarvis: It sounds like this interaction is causing you some distress, and I’m genuinely sorry to hear that. It’s understandable to feel frustrated when things aren’t going as expected, and I recognize there might be some underlying pain or even sarcasm in your statement. 
+
+Despite the frustration you’re experiencing right now, can you tell me about something, however small, that felt positive or pleasant earlier today?
+
+[HAPPINESS] User: yeah i am going to eat chicken today after a long time that feels exciting
+Jarvis: It sounds like you’re genuinely looking forward to your chicken – that’s wonderful. Sometimes, even small pleasures can feel really significant, especially after a period where they weren’t as accessible or enjoyable. I’m sensing a bit of relief alongside the excitement, perhaps indicating things haven’t been easy lately. 
+
+What specifically is making today feel different or brighter than other recent days?
+
+[SADNESS] User: nothing so great, its just that i didn't cook and eat chicken for more than a month now, but today m gonna do that
+Jarvis: It sounds like there’s a lot more to this than just missing chicken. The length of time you’ve gone without it, and the phrasing “nothing so great,” suggests this might be connected to something deeper. It’s okay if it is.
+
+What has been the hardest part of the past month for you?
+
+[NEUTRAL] User: building and integrating all elements of this wellness assistant
+Jarvis: It sounds like a lot is riding on getting this wellness assistant fully functional – building *and* integrating everything must feel incredibly demanding. Sometimes, when we take on so much, it’s easy to feel a little…lost in the details, or perhaps even a bit resentful of the sheer volume of work. 
+
+What specifically feels most challenging about the integration process right now?
+
+[NEUTRAL] User: chatting again and again to unlock the dashboard and see whats wrong 
+Jarvis: It sounds incredibly frustrating to feel like you’re repeatedly hitting a wall trying to access information and understand what’s happening. The persistence you’re showing is admirable, but it also suggests this is causing you significant difficulty. 
+
+What specifically feels most disheartening about needing to repeatedly try to gain access?
+
+[NEUTRAL] User: something or the other keeps failing and after fixing it i have to chat with you again
+Jarvis: It sounds incredibly frustrating to be caught in a cycle of fixing things only to find yourself needing further support shortly after. It’s understandable to feel disheartened when efforts don’t lead to lasting resolution, and I hear a hint of weariness in your message – perhaps even a little frustration directed at the situation itself. 
+
+What specifically feels most challenging about repeatedly addressing these issues?
+
+[NEUTRAL] User: to keep talking to you again and again is the biggest challenge i am facing right now
+Jarvis: It sounds incredibly difficult to feel stuck in a pattern of repeatedly seeking connection, especially when it feels challenging. There’s a sense of weariness beneath the surface, perhaps even a quiet frustration with the effort it takes. 
+
+To gently nurture yourself, try a simple grounding exercise: name five things you can see, four you can touch, three you can hear, two you can smell, and one you can taste. 
+
+Tomorrow, aim to identify one small act of self-compassion you can offer yourself.
+

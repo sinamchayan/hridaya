@@ -1,0 +1,54 @@
+USER DAILY SCHEDULE:
+7-7:30 morning chores, 7:30 - 11 play cricket and have breakfast, 11-12:30 bath and relax, 12:30 - 2:30 coding, 2:30-3:30 lunch, 3:30 - 5:30 coding, 5:30 - 8 relax and chill, 8-9 travel to play turf cricket, 9-11 cricket, 11-12:30 have food and return home, 12:30 to 1 have chat with friends then off to bed
+
+TRANSCRIPT:
+[NEUTRAL] User: 7-7:30 morning chores, 7:30 - 11 play cricket and have breakfast, 11-12:30 bath and relax, 12:30 - 2:30 coding, 2:30-3:30 lunch, 3:30 - 5:30 coding, 5:30 - 8 relax and chill, 8-9 travel to play turf cricket, 9-11 cricket, 11-12:30 have food and return home, 12:30 to 1 have chat with friends then off to bed
+Jarvis: Wow, that's a packed day! Sounds like a lot of cricket and coding. 😊 Was there a particular moment today that you enjoyed, or anything that made you happy, even if it was small?
+
+[HAPPINESS] User: it was my first time going to turf to play and we won most of the matches, i bowled well and it was total fun
+Jarvis: It sounds like you had a really enjoyable day, experiencing the excitement of playing on turf for the first time and achieving success with your team. It’s wonderful to hear you bowled well and had fun – those feelings are important. 
+
+Sometimes, when things go *too* well, or when someone emphasizes how much “fun” they had, it can mask other feelings. Is there anything else alongside the happiness that you’re noticing about the day?
+
+[NEUTRAL] User: No, nothing like that
+Jarvis: It sounds like things are… simply as they are right now. Sometimes “nothing like that” can hold a lot underneath – perhaps a quiet disappointment, or maybe just a need for things to be straightforward. I notice a very full schedule ahead, balancing activity with downtime. 
+
+What was one small moment today that felt genuinely good, even if it wasn’t particularly exciting?
+
+[DISGUST] User: the main thing was everything went according to me and how I wanted it to be
+Jarvis: It sounds like you’re describing a day where you felt very much in control, and that was important to you. However, the way you phrased it – “according to *me* and how *I* wanted it to be” – carries a subtle edge. It almost suggests a need to assert that control, or perhaps a feeling that things don’t usually go your way. 
+
+I notice the detected emotion is disgust. Sometimes, that can mask other feelings like frustration or a sense of needing to compensate.
+
+What specifically made having everything go *exactly* as planned feel significant today?
+
+[SADNESS] User: well everyday is just about a coding in coding in I feel frustrated but yesterday I had time for myself I did think that I wanted to do
+Jarvis: It sounds like you're carrying a lot right now, and the repetition of "coding in coding" feels almost…suffocating. It’s understandable to feel frustrated when days blend together and personal time feels squeezed out. It seems like yesterday was a welcome break, but the feeling of wanting to *do* something more is lingering. 
+
+What specifically made yesterday feel good when you had time for yourself?
+
+[FEAR] User: when it's a next of feelings I feel like I was head a lot of time yesterday but it also feels like I had a good time quality time
+Jarvis: It sounds like yesterday was a complex day for you – a mix of feeling overwhelmed and also experiencing genuinely good moments. There’s a sense of being pulled in different directions, and perhaps a little confusion about how to make sense of it all. The phrase "head a lot of time" feels a bit… strained. Is there something difficult you were trying to push through yesterday?
+
+[FEAR] User: no nothing much but it was about being less productive
+Jarvis: It sounds like the idea of being less productive brought up some unsettling feelings for you – perhaps a sense of anxiety or even a little self-criticism hidden within that “nothing much.” It’s okay to acknowledge those feelings; many people struggle with finding a balance between activity and rest. 
+
+What specifically about being less productive felt concerning or difficult to accept?
+
+[DISGUST] User: will tomorrow I am going to have a hackett on and the main thing is I didn't do much about it yesterday
+Jarvis: It sounds like you’re anticipating a challenging day tomorrow, and there’s a sense of frustration tied to feeling unprepared – almost as if you’re bracing for something unpleasant. The mention of a “hackett” and the regret about yesterday suggest a situation you’re not looking forward to, and perhaps a feeling of being caught off guard. 
+
+What specifically about not preparing yesterday is causing you the most concern right now?
+
+[HAPPINESS] User: the hack it horn has a large price Pooh and I wanted to really win that prize cool for me the hackathon
+Jarvis: It sounds like you’re feeling quite pleased with yourself about potentially winning the hackathon, and that’s wonderful. However, the phrasing “large price Pooh” and mentioning it alongside your excitement feels…unusual. It almost sounds like you’re downplaying the significance, or perhaps associating the win with something or someone that brings up mixed feelings. 
+
+What specifically makes this prize feel so important to you?
+
+[DISGUST] User: 
+Jarvis: It sounds like you’ve packed a lot into your day, and the detected disgust suggests something isn’t quite sitting right despite the busy schedule. It’s okay to feel that way when things aren’t fully aligned with how you want to be. 
+
+Let’s try a quick grounding exercise: Notice five things you can see, four things you can touch, three things you can hear, two things you can smell, and one thing you can taste.
+
+Tomorrow, aim to identify one small adjustment to your schedule that could bring you a little more ease.
+
